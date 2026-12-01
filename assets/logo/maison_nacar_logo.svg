@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="pearlBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCF6F2"/>
+      <stop offset="34%" stop-color="#F1E1E6"/>
+      <stop offset="58%" stop-color="#E6E5EE"/>
+      <stop offset="78%" stop-color="#EEE9E0"/>
+      <stop offset="100%" stop-color="#FBF3EE"/>
+    </linearGradient>
+    <radialGradient id="orbRose" cx="25%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#F2D3DB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F2D3DB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGold" cx="78%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#F1E4CF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F1E4CF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sealRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C77486"/>
+      <stop offset="35%" stop-color="#B88A52"/>
+      <stop offset="70%" stop-color="#9F8FB8"/>
+      <stop offset="100%" stop-color="#9F4A5B"/>
+    </linearGradient>
+    <linearGradient id="roseMonogram" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9F4A5B"/>
+      <stop offset="100%" stop-color="#7F3445"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#pearlBg)"/>
+  <rect width="1024" height="1024" fill="url(#orbRose)"/>
+  <rect width="1024" height="1024" fill="url(#orbGold)"/>
+  <circle cx="512" cy="512" r="356" fill="#FFFFFF" fill-opacity="0.42"/>
+  <circle cx="512" cy="512" r="356" fill="none" stroke="url(#sealRing)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="512" cy="512" r="304" fill="none" stroke="url(#sealRing)" stroke-width="8" stroke-opacity="0.65" stroke-linecap="round"/>
+  <!-- Sparkle accent on top-right of seal -->
+  <path d="M764 236 C768 264, 780 276, 808 280 C780 284, 768 296, 764 324 C760 296, 748 284, 720 280 C748 276, 760 264, 764 236 Z" fill="#B88A52"/>
+  <!-- Cormorant-inspired editorial serif 'N' monogram -->
+  <path d="M352 676 L352 656 C378 654, 388 642, 388 608 L388 386 C380 374, 368 368, 348 366 L348 346 L432 346 L612 586 L612 414 C612 380, 600 368, 572 366 L572 346 L676 346 L676 366 C650 368, 638 380, 638 414 L638 680 L616 680 L414 412 L414 608 C414 642, 426 654, 456 656 L456 676 Z" fill="url(#roseMonogram)"/>
+</svg>

@@ -1,0 +1,660 @@
+{
+  "@@locale": "es",
+  "appName": "Maison Nácar",
+  "brandWordmark": "MAISON NÁCAR",
+  "splashTagline": "Tu momento, reservado",
+  "weAwaitYou": "Te esperamos",
+  "skip": "Saltar",
+  "next": "Siguiente",
+  "start": "Empezar",
+  "back": "Volver",
+  "close": "Cerrar",
+  "continueLabel": "Continuar",
+  "done": "Listo",
+  "understood": "Entendido",
+  "change": "Cambiar",
+  "undo": "Deshacer",
+  "retry": "Reintentar",
+  "onb1Title": "Reserva en cuatro toques",
+  "onb1Subtitle": "Servicio, estilista, fecha y listo. Sin formularios largos ni llamadas.",
+  "onb1PillNoCalls": "Sin llamadas",
+  "onb1PillInstant": "Confirmación al instante",
+  "onb1SlideHint": "Desliza para confirmar",
+  "onb2Title": "Elige a tu estilista de confianza",
+  "onb2Subtitle": "Mira su trabajo, sus reseñas y su próxima hora libre antes de reservar.",
+  "onb2PillReviews": "4.9 · 212 reseñas",
+  "onb2PillFavorite": "Tu favorita",
+  "onb2Tomorrow10": "Mañana 10:00",
+  "onb3Title": "Te recordamos tu cita",
+  "onb3Subtitle": "Avisos un día y dos horas antes. Cambia o cancela gratis hasta 24 horas antes.",
+  "onb3Now": "ahora",
+  "onb3NotifTitle": "Tu cita es mañana",
+  "onb3NotifBody": "Balayage con Sofía, {date} a las 10:00. ¿Confirmas que vienes?",
+  "@onb3NotifBody": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "onb3Confirm": "Confirmo",
+  "onb3PillFree24h": "Gratis hasta 24 h antes",
+  "loginTagline": "Te estábamos esperando",
+  "loginTitle": "Bienvenido de vuelta",
+  "loginSubtitle": "Inicia sesión para ver y cambiar tus citas.",
+  "emailPlaceholder": "Correo",
+  "passwordPlaceholder": "Contraseña",
+  "showPassword": "Mostrar contraseña",
+  "forgotPasswordQuestion": "¿Olvidaste tu contraseña?",
+  "loginAction": "Iniciar sesión",
+  "orContinueWith": "o continúa con",
+  "google": "Google",
+  "apple": "Apple",
+  "noAccountQuestion": "¿No tienes cuenta?",
+  "registerAction": "Regístrate",
+  "exploreAsGuest": "Explorar sin cuenta",
+  "signupTitle": "Crea tu cuenta",
+  "signupSubtitle": "Guarda tus estilistas favoritas y gestiona tus citas.",
+  "fullNamePlaceholder": "Nombre y apellido",
+  "phonePrefix": "+51",
+  "phonePlaceholder": "Celular",
+  "passwordWeak": "Débil",
+  "passwordMedium": "Media",
+  "passwordStrong": "Fuerte",
+  "termsText": "Acepto los términos y la política de privacidad, y recibir recordatorios por WhatsApp.",
+  "createAccountAction": "Crear cuenta",
+  "hasAccountQuestion": "¿Ya tienes cuenta?",
+  "forgotStep1Title": "Recupera tu contraseña",
+  "forgotStep1Subtitle": "Te enviamos un código de 4 dígitos a tu correo.",
+  "sendCodeAction": "Enviar código",
+  "forgotStep2Title": "Revisa tu correo",
+  "forgotStep2SubtitlePrefix": "Escribe el código que enviamos a ",
+  "verifyAction": "Verificar",
+  "resendCodeIn": "Reenviar código en {seconds} s",
+  "@resendCodeIn": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "resendCode": "Reenviar código",
+  "forgotStep3Title": "Nueva contraseña",
+  "forgotStep3Subtitle": "Usa al menos 8 caracteres, una mayúscula y un número.",
+  "newPasswordPlaceholder": "Nueva contraseña",
+  "repeatPasswordPlaceholder": "Repite la contraseña",
+  "savePasswordAction": "Guardar contraseña",
+  "tabHome": "Inicio",
+  "tabServices": "Servicios",
+  "tabAppointments": "Citas",
+  "tabProfile": "Perfil",
+  "homeGreetingUser": "Hola, {name}",
+  "@homeGreetingUser": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeGreetingGuest": "Hola",
+  "homeSubtitleUser": "¿Qué te regalamos esta semana?",
+  "homeSubtitleGuest": "Reserva sin cuenta o inicia sesión para guardar tus citas.",
+  "nextAppointmentTitle": "Tu próxima cita",
+  "withStylist": "con {name}",
+  "@withStylist": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "withStylistAt": "con {name} · {time}",
+  "@withStylistAt": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "bookAnotherCta": "Reserva otra cita",
+  "bookYourCta": "Reserva tu cita",
+  "bookCtaSubtitle": "Elige servicio, estilista y hora en un minuto.",
+  "categoriesTitle": "Categorías",
+  "mostRequestedTitle": "Los más pedidos",
+  "seeAll": "Ver todos",
+  "repeatLastVisitTitle": "Repite tu última visita",
+  "repeatAction": "Repetir",
+  "ourTeamTitle": "Nuestro equipo",
+  "promoTitlePrefix": "Martes de ",
+  "promoTitleAccent": "color",
+  "promoSubtitle": "15 % en balayage y mechas, todos los martes de noviembre.",
+  "promoBadge": "Se aplica en el salón",
+  "servicesTitle": "Servicios",
+  "searchServicesHint": "Busca balayage, uñas, masaje…",
+  "clearSearch": "Borrar",
+  "allCategories": "Todos",
+  "servicesCountOne": "1 servicio",
+  "servicesCountMany": "{count} servicios",
+  "@servicesCountMany": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "fromPrice": "Desde {price}",
+  "@fromPrice": {
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "fromPriceLower": "desde {price}",
+  "@fromPriceLower": {
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "noResultsTitle": "Sin resultados para «{query}»",
+  "@noResultsTitle": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "noResultsSubtitle": "Revisa cómo lo escribiste o elige una categoría.",
+  "seeAllServices": "Ver todos los servicios",
+  "includesTitle": "Incluye",
+  "addExtraTitle": "Agrega un extra",
+  "addExtraOptional": "Agrega un extra (opcional)",
+  "whoPerformsTitle": "Quién lo realiza",
+  "finalPriceNote": "El precio final depende de la estilista y del largo de tu cabello. Lo ves antes de confirmar.",
+  "fromLabel": "Desde",
+  "fromWithOneExtra": "Desde, con 1 extra",
+  "fromWithManyExtras": "Desde, con {count} extras",
+  "@fromWithManyExtras": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "bookAction": "Reservar",
+  "bookWithStylist": "Reservar con {name}",
+  "@bookWithStylist": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "reviewsCount": "{count} reseñas",
+  "@reviewsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "yearsExperience": "años de experiencia",
+  "visitsWithYou": "visitas contigo",
+  "nextFreeSlot": "Próxima hora libre: {slot}",
+  "@nextFreeSlot": {
+    "placeholders": {
+      "slot": { "type": "String" }
+    }
+  },
+  "freeAtSlot": "Libre {slot}",
+  "@freeAtSlot": {
+    "placeholders": {
+      "slot": { "type": "String" }
+    }
+  },
+  "noFreeSlotsShort": "Sin horas",
+  "aboutStylistTitle": "Sobre {name}",
+  "@aboutStylistTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "specialtiesTitle": "Especialidades",
+  "portfolioTitle": "Su trabajo",
+  "reviewsTitle": "Reseñas",
+  "seeAllReviews": "Ver las {count}",
+  "@seeAllReviews": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "stylistReviewsSheetTitle": "Reseñas de {name}",
+  "@stylistReviewsSheetTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "favoriteTag": "Favorita",
+  "viewProfile": "Ver perfil",
+  "seniorLabel": "senior",
+  "step1Name": "Servicio",
+  "step2Name": "Estilista",
+  "step3Name": "Fecha y hora",
+  "step4Name": "Confirmar",
+  "bookingFlowSubtitle": "Reserva tu cita",
+  "rescheduleFlowSubtitle": "Reprogramar cita",
+  "step1Title": "Elige tu servicio",
+  "step1LeadDefault": "Toca un servicio para ver sus extras.",
+  "step1LeadLocked": "Servicios que realiza {name}.",
+  "@step1LeadLocked": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "withStylistChip": "Con {name}",
+  "@withStylistChip": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "step2Title": "Elige a tu estilista",
+  "step2Lead": "Precios para {service}{withExtras}. La tarifa cambia según la experiencia.",
+  "@step2Lead": {
+    "placeholders": {
+      "service": { "type": "String" },
+      "withExtras": { "type": "String" }
+    }
+  },
+  "withExtrasSuffix": " con extras",
+  "anyStylistTitle": "Cualquier estilista",
+  "anyStylistSubtitle": "Te asignamos a quien esté libre. Más horas disponibles.",
+  "anyStylistLower": "cualquier estilista",
+  "step3Title": "Elige fecha y hora",
+  "step3LeadAny": "Horas libres de todo el equipo. Duración: {duration}.",
+  "@step3LeadAny": {
+    "placeholders": {
+      "duration": { "type": "String" }
+    }
+  },
+  "step3LeadStylist": "Horas libres de {name}. Duración: {duration}.",
+  "@step3LeadStylist": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "duration": { "type": "String" }
+    }
+  },
+  "currentAppointmentBanner": "Tu cita actual: ",
+  "seeCalendar": "Ver calendario",
+  "todayLabel": "Hoy",
+  "tomorrowLabel": "Mañana",
+  "morningTitle": "Mañana",
+  "afternoonTitle": "Tarde",
+  "eveningTitle": "Noche",
+  "slotsCountOne": "1 hora",
+  "slotsCountMany": "{count} horas",
+  "@slotsCountMany": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "legendMostRequested": "Más pedida",
+  "legendLastSpot": "Último cupo",
+  "legendFreeSlots": "Horas libres",
+  "legendFewSlots": "Pocas horas",
+  "legendClosedOrFull": "Cerrado o lleno",
+  "noSlotsTitle": "No quedan horas el {date}",
+  "@noSlotsTitle": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "noSlotsTeamSubtitle": "Todo el equipo está ocupado ese día. Prueba otra fecha o únete a la lista de espera.",
+  "noSlotsStylistSubtitle": "{name} tiene la agenda llena ese día. Prueba otra fecha o únete a la lista de espera.",
+  "@noSlotsStylistSubtitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "altDayChip": "{date} · {count} horas",
+  "@altDayChip": {
+    "placeholders": {
+      "date": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "seeSlotsAnyStylist": "Ver horas con cualquier estilista",
+  "notifyMeWaitlist": "Avísame si se libera",
+  "calendarSheetTitle": "Elige una fecha",
+  "calendarSheetSubtitle": "Los días sin punto no tienen horas libres.",
+  "waitlistTitle": "Lista de espera",
+  "waitlistSubtitleAny": "Te escribimos por WhatsApp si se libera una hora el {date}.",
+  "@waitlistSubtitleAny": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "waitlistSubtitleStylist": "Te escribimos por WhatsApp si se libera una hora el {date} con {name}.",
+  "@waitlistSubtitleStylist": {
+    "placeholders": {
+      "date": { "type": "String" },
+      "name": { "type": "String" }
+    }
+  },
+  "waitlistQuestion": "¿En qué momento te viene mejor?",
+  "waitlistAnyTime": "Cualquier hora",
+  "joinWaitlistAction": "Unirme a la lista",
+  "notNow": "Ahora no",
+  "almostThereBanner": "¡Ya casi! Revisa tu reserva",
+  "stylistLabel": "Estilista",
+  "assignedBadge": "asignada",
+  "dateLabel": "Fecha",
+  "timeLabel": "Hora",
+  "durationLabel": "Duración",
+  "totalToPayAtSalon": "Total a pagar en el salón",
+  "noteForStylistTitle": "Nota para {name}",
+  "@noteForStylistTitle": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "optionalTag": "(opcional)",
+  "notePlaceholder": "Referencias, sensibilidad del cuero cabelludo o lo que quieras que sepa.",
+  "guaranteeCardTitle": "Tarjeta de garantía",
+  "guaranteeCardSubEmpty": "Agrega una tarjeta. No cobramos nada ahora.",
+  "guaranteeCardSubSelected": "{brand} •••• {last4} · Cambiar",
+  "@guaranteeCardSubSelected": {
+    "placeholders": {
+      "brand": { "type": "String" },
+      "last4": { "type": "String" }
+    }
+  },
+  "guaranteeLockNote": "No cobramos nada ahora. Pagas en el salón, después de tu cita. Cambia o cancela gratis hasta 24 horas antes. ",
+  "viewPolicyLink": "Ver política",
+  "noChargesNowTrust": "Sin cobros ahora · Confirmación al instante",
+  "reviewChangeAction": "Revisar cambio",
+  "slideToConfirmBooking": "Desliza para confirmar · {price}",
+  "@slideToConfirmBooking": {
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "confirmingBooking": "Confirmando tu cita…",
+  "bookingConfirmedFlash": "¡Reserva confirmada!",
+  "slideToConfirmReschedule": "Desliza para confirmar el cambio",
+  "savingChange": "Guardando el cambio…",
+  "appointmentRescheduledFlash": "¡Cita reprogramada!",
+  "slideToConfirmCancel": "Desliza para cancelar la cita",
+  "cancellingAppointment": "Cancelando…",
+  "appointmentCancelledFlash": "Cita cancelada",
+  "slideSemanticsHint": "{label}. Desliza hacia la derecha o presiona Enter.",
+  "@slideSemanticsHint": {
+    "placeholders": {
+      "label": { "type": "String" }
+    }
+  },
+  "howToContinueTitle": "¿Cómo quieres continuar?",
+  "howToContinueSubtitle": "Para confirmar necesitamos saber quién viene.",
+  "continueAsGuest": "Continuar como invitado",
+  "accountBenefitNote": "Con una cuenta ves, cambias y repites tus citas desde la app.",
+  "yourDataTitle": "Tus datos",
+  "yourDataSubtitle": "Te enviamos la confirmación y los recordatorios aquí.",
+  "saveAndContinue": "Guardar y continuar",
+  "addCardTitle": "Agregar tarjeta",
+  "addCardSubtitle": "Solo como garantía. No cobramos nada ahora.",
+  "cardNumberPlaceholder": "Número de tarjeta",
+  "cardExpiryPlaceholder": "MM/AA",
+  "cardCvvPlaceholder": "CVV",
+  "cardHolderPlaceholder": "Nombre en la tarjeta",
+  "saveCardAction": "Guardar tarjeta",
+  "cardEncryptedNote": "Cifrada. No guardamos el CVV.",
+  "cardNumberError": "Revisa el número de la tarjeta.",
+  "cardExpiryError": "La fecha debe ser MM/AA y no estar vencida.",
+  "cardCvvError": "El CVV tiene 3 o 4 dígitos.",
+  "pickCardSubtitle": "No se cobra nada ahora. Solo se usa si no asistes o cancelas tarde.",
+  "selectedBadge": "Elegida",
+  "addAnotherCard": "Agregar otra tarjeta",
+  "expiresLabel": "Vence {expiry}",
+  "@expiresLabel": {
+    "placeholders": {
+      "expiry": { "type": "String" }
+    }
+  },
+  "slotTakenTitle": "Esa hora se acaba de ocupar",
+  "slotTakenWithAlts": "Alguien reservó las {time} del {date} hace un momento. Estas son las horas más cercanas:",
+  "@slotTakenWithAlts": {
+    "placeholders": {
+      "time": { "type": "String" },
+      "date": { "type": "String" }
+    }
+  },
+  "slotTakenNoAlts": "Alguien reservó las {time} del {date} y no quedan más horas ese día.",
+  "@slotTakenNoAlts": {
+    "placeholders": {
+      "time": { "type": "String" },
+      "date": { "type": "String" }
+    }
+  },
+  "chooseAnotherDayOrTime": "Elegir otro día u hora",
+  "chooseAnotherDay": "Elegir otro día",
+  "bookingDoneTitle": "Todo listo",
+  "bookingDoneSubtitle": "Tu cita está confirmada.\nTe enviamos el detalle por WhatsApp y correo.",
+  "placeLabel": "Lugar",
+  "salonLocationShort": "Barranco, Lima",
+  "payAtSalonLabel": "Pagas en el salón",
+  "addToCalendarAction": "Añadir al calendario",
+  "viewOrRescheduleAction": "Ver o reprogramar",
+  "backToHomeAction": "Volver al inicio",
+  "countdownPrefix": "Te llevamos al inicio en ",
+  "secondSingular": "segundo",
+  "secondsPlural": "segundos",
+  "stayHereAction": "Quedarme",
+  "myAppointmentsTitle": "Mis citas",
+  "upcomingTab": "Próximas",
+  "pastTab": "Pasadas",
+  "statusConfirmed": "Confirmada",
+  "statusRescheduled": "Reprogramada",
+  "statusCancelled": "Cancelada",
+  "statusCompleted": "Completada",
+  "rateAction": "Calificar",
+  "bookAgainAction": "Reservar de nuevo",
+  "noUpcomingTitle": "No tienes citas próximas",
+  "noUpcomingSubLogged": "Reserva tu próximo momento en Maison Nácar.",
+  "noUpcomingSubGuest": "Reserva como invitado o inicia sesión para ver tus citas.",
+  "bookAppointmentAction": "Reservar cita",
+  "noPastTitle": "Aún no hay visitas pasadas",
+  "noPastSubtitle": "Aquí verás tus citas anteriores para calificarlas o repetirlas.",
+  "yourAppointmentTitle": "Tu cita",
+  "extrasLabel": "Extras",
+  "codeLabel": "Código",
+  "yourNoteLabel": "Tu nota: «{note}»",
+  "@yourNoteLabel": {
+    "placeholders": {
+      "note": { "type": "String" }
+    }
+  },
+  "salonAddressFull": "Av. San Martín 512, Barranco, Lima",
+  "salonAddressShort": "Av. San Martín 512, Barranco",
+  "salonAddressRef": "A dos cuadras del Parque Municipal",
+  "directionsAction": "Cómo llegar",
+  "calendarAction": "Calendario",
+  "whatsappAction": "WhatsApp",
+  "callAction": "Llamar",
+  "emailAction": "Correo",
+  "rescheduleAction": "Reprogramar",
+  "cancelAppointmentAction": "Cancelar cita",
+  "cancelPolicyLateNote": "Faltan menos de 24 horas: cambiar o cancelar ahora tiene un costo de S/ 50.",
+  "cancelPolicyFreeUntil": "Cambia o cancela gratis hasta el {date} a las {time}.",
+  "@cancelPolicyFreeUntil": {
+    "placeholders": {
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "yourRatingLabel": "Tu calificación",
+  "rateVisitAction": "Calificar visita",
+  "repeatThisAppointmentAction": "Repetir esta cita",
+  "rescheduleSheetTitle": "¿Cambiamos tu cita?",
+  "beforeLabel": "Antes",
+  "nowLabel": "Ahora",
+  "rescheduleLateWarning": "Faltan menos de 24 horas para tu cita. Este cambio tiene un costo de S/ 50 que se paga en el salón.",
+  "rescheduleFreeOk": "Sin costo: faltan más de 24 horas para tu cita.",
+  "chooseAnotherTime": "Elegir otra hora",
+  "cancelSheetTitle": "¿Cancelar tu cita?",
+  "cancelLateWarning": "Faltan menos de 24 horas. Si cancelas, cobraremos S/ 50 a tu tarjeta de garantía. ¿Prefieres reprogramar?",
+  "cancelFreeOk": "Cancelación sin costo: faltan más de 24 horas.",
+  "cancelReasonQuestion": "¿Nos cuentas por qué? (opcional)",
+  "cancelReason1": "No puedo asistir",
+  "cancelReason2": "Encontré otra hora",
+  "cancelReason3": "Me siento mal",
+  "cancelReason4": "Otro motivo",
+  "betterRescheduleAction": "Mejor reprogramar",
+  "keepMyAppointmentAction": "Mantener mi cita",
+  "rateScreenTitle": "Califica tu visita",
+  "howWasItWith": "¿Cómo te fue con {name}?",
+  "@howWasItWith": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "ratingLabel1": "No fue lo que esperaba",
+  "ratingLabel2": "Puede mejorar",
+  "ratingLabel3": "Estuvo bien",
+  "ratingLabel4": "Muy buena",
+  "ratingLabel5": "¡Me encantó!",
+  "whatWouldYouHighlight": "¿Qué destacarías?",
+  "reviewTagResult": "Resultado",
+  "reviewTagPunctuality": "Puntualidad",
+  "reviewTagCare": "Trato",
+  "reviewTagCleanliness": "Limpieza",
+  "reviewTagAmbience": "Ambiente",
+  "reviewTagAdvice": "Asesoría",
+  "tellUsMoreOptional": "Cuéntanos más (opcional)",
+  "submitRatingAction": "Enviar calificación",
+  "profileTitle": "Perfil",
+  "guestLabel": "Invitada",
+  "guestProfileSubtitle": "Inicia sesión para guardar tus citas y favoritas.",
+  "statAppointments": "citas",
+  "statFavorites": "favoritas",
+  "statReviews": "reseñas",
+  "myDataRow": "Mis datos",
+  "nameLabel": "Nombre",
+  "phoneChangeVerificationNote": "Para cambiar tu celular te enviaremos un código de verificación.",
+  "favoriteStylistsRow": "Estilistas favoritas",
+  "guaranteeCardsRow": "Tarjetas de garantía",
+  "noneLabel": "Ninguna",
+  "reminder1DayTitle": "Recordatorio un día antes",
+  "reminder1DaySubtitle": "Por WhatsApp y notificación",
+  "reminder2HoursTitle": "Recordatorio dos horas antes",
+  "reminder2HoursSubtitle": "Para que llegues a tiempo",
+  "promotionsPrefTitle": "Promociones",
+  "promotionsPrefSubtitle": "Una o dos al mes, como mucho",
+  "theSalonRow": "El salón",
+  "theSalonSubtitle": "Dirección, horario y reglas",
+  "cancellationPolicyRow": "Política de cancelación",
+  "whatsappHelpRow": "Ayuda por WhatsApp",
+  "logoutRow": "Cerrar sesión",
+  "versionFooter": "Maison Nácar · versión 1.0",
+  "cardsScreenTitle": "Tarjetas",
+  "defaultCardBadge": "Predeterminada",
+  "useThisCardBadge": "Usar esta",
+  "noCardsTitle": "Sin tarjetas",
+  "noCardsSubtitle": "Agrega una para reservar. No cobramos nada ahora.",
+  "cardsGuaranteeExplanation": "Tu tarjeta solo queda como garantía de la reserva. Pagas en el salón, después de tu cita. Solo cobramos S/ 50 si no asistes o cancelas con menos de 24 horas.",
+  "notificationsTitle": "Notificaciones",
+  "markAllAsRead": "Marcar todo como leído",
+  "allCaughtUpTitle": "Todo al día",
+  "allCaughtUpSubtitle": "Aquí verás tus recordatorios y novedades.",
+  "scheduleTitle": "Horario",
+  "openTodayBadge": "Abierto hoy",
+  "closedTodayBadge": "Cerrado hoy",
+  "scheduleMonFri": "Lunes a viernes",
+  "scheduleMonFriHours": "9:00 – 20:00",
+  "scheduleSat": "Sábado",
+  "scheduleSatHours": "9:00 – 18:00",
+  "scheduleSun": "Domingo",
+  "scheduleSunClosed": "Cerrado",
+  "contactTitle": "Contacto",
+  "beforeYourVisitTitle": "Antes de tu visita",
+  "salonRule1": "Llega 10 minutos antes para tu bebida de bienvenida.",
+  "salonRule2": "Tolerancia de 15 minutos; después la cita puede acortarse.",
+  "salonRule3": "Cambia o cancela gratis hasta 24 horas antes.",
+  "salonRule4": "Pagas al final con tarjeta, Yape o efectivo.",
+  "favoritesScreenTitle": "Tus favoritas",
+  "noFavoritesTitle": "Aún no tienes favoritas",
+  "noFavoritesSubtitle": "Toca el corazón en el perfil de una estilista para guardarla aquí.",
+  "meetTheTeamAction": "Conocer al equipo",
+  "offlineTitle": "Sin conexión",
+  "offlineSubtitle": "Revisa tu internet. Tus citas guardadas siguen disponibles cuando vuelvas.",
+  "policySheetTitle": "Política de cancelación",
+  "policySheetSubtitle": "Para cuidar el tiempo de nuestras estilistas.",
+  "policyRule1Bold": "Gratis hasta 24 horas antes.",
+  "policyRule1Text": " Cambia o cancela desde Mis citas sin costo.",
+  "policyRule2Bold": "Menos de 24 horas o inasistencia:",
+  "policyRule2Text": " cobramos S/ 50 a tu tarjeta de garantía.",
+  "policyRule3Bold": "Tolerancia de 15 minutos.",
+  "policyRule3Text": " Después, la cita puede acortarse o reprogramarse.",
+  "policyRule4Bold": "El pago es en el salón,",
+  "policyRule4Text": " con tarjeta, Yape o efectivo, después de tu servicio.",
+  "toastLoginCheckCredentials": "Revisa tu correo y tu contraseña.",
+  "toastLoggedIn": "Sesión iniciada.",
+  "toastLoggedInConfirmBooking": "Sesión iniciada. Confirma tu reserva.",
+  "toastLoggedInWithProvider": "Entraste con {provider}.",
+  "@toastLoggedInWithProvider": {
+    "placeholders": {
+      "provider": { "type": "String" }
+    }
+  },
+  "toastPhoneValidation": "El celular debe tener 9 dígitos y empezar con 9.",
+  "toastCompleteMarkedFields": "Completa los campos marcados.",
+  "toastAcceptTerms": "Acepta los términos para crear tu cuenta.",
+  "toastAccountCreated": "Cuenta creada. ¡Bienvenido, {name}!",
+  "@toastAccountCreated": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "toastNewCodeSent": "Te enviamos un código nuevo.",
+  "toastValidEmail": "Escribe un correo válido.",
+  "toastPasswordRequirements": "La contraseña necesita 8 caracteres, una mayúscula y un número.",
+  "toastPasswordsMismatch": "Las contraseñas no coinciden.",
+  "toastPasswordUpdated": "Contraseña actualizada. Ya puedes iniciar sesión.",
+  "toastFavoriteAdded": "{name} está en tus favoritas.",
+  "@toastFavoriteAdded": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "toastFavoriteRemoved": "Quitaste a {name} de tus favoritas.",
+  "@toastFavoriteRemoved": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "toastNowSeeingAllTeamSlots": "Ahora ves las horas de todo el equipo.",
+  "toastSlideToRightHint": "Desliza el botón hacia la derecha para confirmar.",
+  "toastAddGuaranteeCardToConfirm": "Agrega una tarjeta de garantía para confirmar.",
+  "toastTimeChangedReviewConfirm": "Cambiamos tu hora a las {time}. Revisa y confirma.",
+  "@toastTimeChangedReviewConfirm": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "toastWaitlistJoined": "Listo. Te avisaremos si se libera una hora.",
+  "toastLoginToConfirm": "Inicia sesión para confirmar tu reserva.",
+  "toastCardSaved": "Tarjeta guardada como garantía.",
+  "toastCardUpdated": "Tarjeta actualizada.",
+  "toastDefaultCardUpdated": "Tarjeta predeterminada actualizada.",
+  "toastNewAppointmentOnHome": "Tu nueva cita ya aparece en tu inicio.",
+  "toastStayingOnDone": "Te quedas aquí. Vuelve al inicio cuando quieras.",
+  "toastAddedToCalendar": "Añadido a tu calendario, con aviso un día antes.",
+  "toastOpeningMaps": "Abriendo Google Maps con la ruta al salón.",
+  "toastOpeningWhatsapp": "Abriendo WhatsApp con Maison Nácar.",
+  "toastCallingSalon": "Llamando al 01 247 5512.",
+  "toastOpeningEmail": "Abriendo tu correo: hola@maisonnacar.pe",
+  "toastAppointmentRescheduled": "Listo. Tu cita ahora es el {date} a las {time}.",
+  "@toastAppointmentRescheduled": {
+    "placeholders": {
+      "date": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "toastAppointmentCancelled": "Cita cancelada. Te enviamos la confirmación.",
+  "toastBookAnotherAction": "Reservar otra",
+  "toastReviewSubmitted": "Gracias. Le haremos llegar tu comentario a {name}.",
+  "@toastReviewSubmitted": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "toastEnabled": "Activado.",
+  "toastDisabled": "Desactivado.",
+  "toastLoggedOut": "Cerraste sesión.",
+  "toastMarkedAllRead": "Marcaste todo como leído.",
+  "toastStillOffline": "Todavía sin conexión. Inténtalo en un momento.",
+  "dayMonShort": "Lun",
+  "dayTueShort": "Mar",
+  "dayWedShort": "Mié",
+  "dayThuShort": "Jue",
+  "dayFriShort": "Vie",
+  "daySatShort": "Sáb",
+  "daySunShort": "Dom"
+}
